@@ -1,16 +1,12 @@
-package tests;
+package tests.threads;
 
-import java.lang.Thread.Builder.OfVirtual;
 import java.text.SimpleDateFormat;
-import java.util.Arrays;
 import java.util.Calendar;
 import java.util.HashSet;
 
 /*Сортировка слиянием рекурсивным путем
- * через создание потоков, каждый из которых обрабатывает свой кусок массива
- * при большом количестве элементов в массиве получаем OutOfMemory
- * поскольку потоков становится слишком много
- * 
+ * через создание виртуальных потоков, каждый из которых обрабатывает свой кусок массива
+ *
  */
 
 public class MergeSortVirtualThreads implements Runnable{

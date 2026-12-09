@@ -1,6 +1,4 @@
-package tests;
-
-import java.util.Scanner;
+package tests.collections;
 
 public class collectionsTest {
 	
