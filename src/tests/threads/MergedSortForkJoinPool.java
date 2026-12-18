@@ -38,7 +38,7 @@ public class MergedSortForkJoinPool {
 		System.out.println("begin sort "+sdf.format(Calendar.getInstance().getTime()));
 		HashSet<String> s = new HashSet<String>();
 		ArrSorter sorter = new ArrSorter(arr, s);
-		ForkJoinPool forkJoinPool = new ForkJoinPool();
+		ForkJoinPool forkJoinPool = new ForkJoinPool(30);
         arr = forkJoinPool.invoke(sorter);
         
         System.out.println("end sort "+sdf.format(Calendar.getInstance().getTime()));
